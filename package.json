@@ -1,0 +1,17 @@
+{
+  "name": "http-content-type-header-parse-kit",
+  "version": "0.1.0",
+  "description": "Parses HTTP Content-Type headers to return media type, charset, and boundary.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
