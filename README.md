@@ -44,3 +44,10 @@ without the parser having to guess. A parameter with no `=` is returned with an
 empty string value rather than being dropped, because `charset` and
 `charset=` are indistinguishable once trimmed and callers usually want to see
 that the parameter was present.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
